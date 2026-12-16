@@ -43,8 +43,8 @@
 
 			"TakeDmgPatch1_Windows"		"\xEB"
 			"TakeDmgPatch1_Windows64"	"\xEB"
-			"TakeDmgPatch1_Linux"		"\xEB"
-			"TakeDmgPatch1_Linux64"		"\xEB"
+			"TakeDmgPatch1_Linux"		"\x90\xE9"
+			"TakeDmgPatch1_Linux64"		"\x90\xE9"
 
 			"CalcDomRevPatch_Windows"	"\x90\x90\x90\x90\x90\x90"
 			"CalcDomRevPatch_Windows64"	"\x90\x90\x90\x90\x90\x90"
@@ -58,30 +58,30 @@
 			{
 				"windows"		"46"
 				"windows64"		"76"
-				"linux"			"520"
-				"linux64"		"558"
+				"linux"			"590"
+				"linux64"		"582"
 			}
 			"TakeDmgPatch1"
 			{
-				"windows"		"844"
-				"windows64"		"1156"
-				"linux"			"504"
-				"linux64"		"495"
+				"windows"		"839"
+				"windows64"		"1160"
+				"linux"			"624"
+				"linux64"		"511"
 			}
 			"CalcDomRevPatch"
 			{
 				"windows"		"65"
 				"windows64"		"88"
-				"linux"			"72"
+				"linux"			"86"
 				"linux64"		"90"
 			}
 			/* Virtual indexes */
 			"IPointsForKill"
 			{
-				"windows"		"80"
-				"windows64"		"80"
-				"linux"			"81"
-				"linux64"		"81"
+				"windows"		"81"
+				"windows64"		"81"
+				"linux"			"82"
+				"linux64"		"82"
 			}
 			"RemoveAllItems"
 			{
@@ -92,10 +92,10 @@
 			}
 			"GoToIntermission"
 			{
-				"windows"		"156"
-				"windows64"		"156"
-				"linux"			"157"
-				"linux64"		"157"
+				"windows"		"157"
+				"windows64"		"157"
+				"linux"			"158"
+				"linux64"		"158"
 			}
 		}
 		"Signatures"
@@ -111,7 +111,7 @@
 			"OnTakeDamage"
 			{
 				"library"		"server"
-				"windows"		"\x55\x8B\xEC\x81\xEC\x40\x01\x00\x00\x56\x89\x4D\xFC"
+				"windows"		"\x55\x8B\xEC\x81\xEC\x60\x01\x00\x00\x56\x89\x4D\xFC"
 				"windows64"		"\x48\x89\x54\x24\x10\x48\x89\x4C\x24\x08\x48\x81\xEC\x48\x02\x00\x00"
 				"linux"			"@_ZN9CCSPlayer12OnTakeDamageERK15CTakeDamageInfo"
 				"linux64"		"@_ZN9CCSPlayer12OnTakeDamageERK15CTakeDamageInfo"
@@ -119,8 +119,8 @@
 			"WantsLagComp"
 			{
 				"library"		"server"
-				"windows"		"\x55\x8B\xEC\x83\xEC\x10\xA1\x2A\x2A\x2A\x2A\x56"
-				"windows64"		"\x48\x89\x6C\x24\x10\x48\x89\x74\x24\x18\x48\x89\x7C\x24\x20\x41\x56\x48\x83\xEC\x50\x48\x8B\x05\xBC\x69\x51\x00"
+				"windows"		"\x55\x8B\xEC\x83\xEC\x10\xA1\x2A\x2A\x2A\x2A\x56\x8B\xF1"
+				"windows64"		"\x48\x89\x6C\x24\x10\x48\x89\x74\x24\x18\x48\x89\x7C\x24\x20\x41\x56\x48\x83\xEC\x50\x48\x8B\x05\x2C\x8D\x51\x00"
 				"linux"			"@_ZNK11CBasePlayer28WantsLagCompensationOnEntityEPKS_PK8CUserCmdPK7CBitVecILi2048EE"
 				"linux64"		"@_ZNK11CBasePlayer28WantsLagCompensationOnEntityEPKS_PK8CUserCmdPK7CBitVecILi2048EE"
 			}
@@ -128,7 +128,7 @@
 			{
 				"library"		"server"
 				"windows"		"\x55\x8B\xEC\x51\xA1\x2A\x2A\x2A\x2A\x89\x4D\xFC"
-				"windows64"		"\x48\x89\x6C\x24\x18\x57\x41\x56\x41\x57\x48\x83\xEC\x30\x48\x8B\x05\x53\xDD\x4B\x00"
+				"windows64"		"\x48\x89\x6C\x24\x18\x57\x41\x56\x41\x57\x48\x83\xEC\x30\x48\x8B\x05\x33\xF0\x4B\x00"
 				"linux"			"@_ZN12CCSGameStats24CalcDominationAndRevengeEP9CCSPlayerS1_Pi"
 				"linux64"		"@_ZN12CCSGameStats24CalcDominationAndRevengeEP9CCSPlayerS1_Pi"
 			}
